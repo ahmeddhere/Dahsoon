@@ -1,0 +1,6 @@
+
+{
+  "name": "Dahsoon - Somali Discovery Navigator",
+  "description": "Somalia’s untold navigator: discovering hidden gems, immersive experiences, and cultural journals with a modern nomadic aesthetic.",
+  "requestFramePermissions": ["microphone"]
+}
